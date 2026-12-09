@@ -1,0 +1,443 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GERMAX Administradora de Seguros. Proteção, orientação e confiança.">
+  <title>GERMAX | Administradora de Seguros</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <a href="#inicio" class="brand">
+      <img src="logonova2.png">
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+    <nav class="nav" id="nav">
+      <a href="#inicio">Início</a>
+      <a href="#seguros">Seguros</a>
+      <a href="#sobre">Sobre nós</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="https://www.instagram.com/germaxcorretora/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+      <a href="#contato">Contato</a>
+      <a href="#cotacao" class="nav-cta">Solicitar cotação</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- INÍCIO COM CARROSSEL DE NATAL -->
+  <section class="hero" id="inicio">
+
+    <div class="hero-slideshow" aria-hidden="true">
+      <div class="hero-slide active"></div>
+      <div class="hero-slide"></div>
+      <div class="hero-slide"></div>
+    </div>
+
+    <div class="snow-layer" aria-hidden="true">
+      <span>❄</span><span>❅</span><span>❄</span>
+      <span>❅</span><span>❄</span><span>❅</span>
+      <span>❄</span><span>❅</span><span>❄</span>
+      <span>❅</span><span>❄</span><span>❅</span>
+    </div>
+
+    <div class="container hero-content">
+      <span class="eyebrow">GERMAX / PROTEÇÃO E CONFIANÇA</span>
+
+      <h1>
+        Protegemos<br>
+        o que <em>importa.</em>
+      </h1>
+
+      <p class="hero-description">
+        Mais do que seguros, oferecemos orientação para você tomar
+        decisões com tranquilidade. Proteção para sua vida, seus planos,
+        seu patrimônio e seu futuro.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#cotacao" class="button button-gold">Solicitar cotação ↗</a>
+        <a href="#seguros" class="button button-outline">Conhecer soluções</a>
+      </div>
+
+      <div class="hero-highlights">
+        <span>✦ Atendimento próximo</span>
+        <span>✦ Orientação clara</span>
+        <span>✦ Mais de 20 anos de atuação</span>
+      </div>
+    </div>
+
+    <div class="hero-side-note">CUIDADO EM CADA DETALHE</div>
+    <div class="hero-indicators">
+      <span class="active"></span>
+      <span></span>
+      <span></span>
+    </div>
+  </section>
+
+  <!-- APRESENTAÇÃO -->
+  <section class="intro section" id="essencia">
+    <div class="container intro-grid">
+      <div>
+        <span class="eyebrow">NOSSA ESSÊNCIA</span>
+        <h2>Segurança para seguir. <em>Confiança para escolher.</em></h2>
+      </div>
+
+      <div class="intro-copy">
+        <p>Acreditamos que contratar um seguro deve ser uma experiência clara, acessível e humana.</p>
+        <p>A GERMAX busca compreender cada necessidade, orientar com transparência e apresentar soluções que façam sentido para cada cliente.</p>
+        <a href="#sobre" class="text-link">Conheça a GERMAX ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEGUROS -->
+  <section class="insurance section" id="seguros">
+    <div class="container">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">NOSSAS SOLUÇÕES</span>
+          <h2>Proteção para <em>o que importa.</em></h2>
+        </div>
+        <p>Conheça nossas opções e encontre a proteção adequada para suas necessidades.</p>
+      </div>
+
+      <div class="insurance-grid">
+
+        <article class="insurance-card" data-product="Automóvel">
+          <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=85" alt="Automóvel">
+          <div class="card-content">
+            <span class="card-label">01 / MOBILIDADE</span>
+            <h3>Automóvel</h3>
+            <p>Mais tranquilidade para seus caminhos e seu veículo.</p>
+            <a href="#cotacao" class="card-link">Saiba mais ↗</a>
+          </div>
+        </article>
+
+        <article class="insurance-card" data-product="Motocicleta">
+          <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=800&q=85" alt="Motocicleta">
+          <div class="card-content">
+            <span class="card-label">02 / MOBILIDADE</span>
+            <h3>Motocicleta</h3>
+            <p>Proteção para acompanhar você em cada trajeto.</p>
+            <a href="#cotacao" class="card-link">Saiba mais ↗</a>
+          </div>
+        </article>
+
+        <article class="insurance-card" data-product="Vida">
+         <img src="https://images.unsplash.com/photo-1648221350871-e3ae3c8d0f58?auto=format&fit=crop&w=800&q=85" alt="Família reunida">
+          <div class="card-content">
+            <span class="card-label">03 / PESSOAS</span>
+            <h3>Vida</h3>
+            <p>Cuidado e proteção para você e quem é importante.</p>
+            <a href="#cotacao" class="card-link">Saiba mais ↗</a>
+          </div>
+        </article>
+
+        <article class="insurance-card" data-product="Residencial">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=85" alt="Interior de residência">
+          <div class="card-content">
+            <span class="card-label">04 / PATRIMÔNIO</span>
+            <h3>Residencial</h3>
+            <p>Seu lar merece cuidado em todos os momentos.</p>
+            <a href="#cotacao" class="card-link">Saiba mais ↗</a>
+          </div>
+        </article>
+
+        <article class="insurance-card" data-product="Empresarial">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=85" alt="Ambiente empresarial">
+          <div class="card-content">
+            <span class="card-label">05 / NEGÓCIOS</span>
+            <h3>Empresarial</h3>
+            <p>Soluções para proteger sua empresa e sua operação.</p>
+            <a href="#cotacao" class="card-link">Saiba mais ↗</a>
+          </div>
+        </article>
+
+        <article class="insurance-card" data-product="Saúde">
+          <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=85" alt="Profissional de saúde">
+          <div class="card-content">
+            <span class="card-label">06 / BEM-ESTAR</span>
+            <h3>Saúde</h3>
+            <p>Mais atenção ao cuidado e ao bem-estar.</p>
+            <a href="#cotacao" class="card-link">Saiba mais ↗</a>
+          </div>
+        </article>
+
+        <article class="insurance-card" data-product="Rural / Agronegócio">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=85" alt="Campo e atividade rural">
+          <div class="card-content">
+            <span class="card-label">07 / AGRONEGÓCIO</span>
+            <h3>Rural</h3>
+            <p>Proteção para o campo, a produção e o patrimônio.</p>
+            <a href="#cotacao" class="card-link">Saiba mais ↗</a>
+          </div>
+        </article>
+
+        <article class="insurance-card" data-product="Outros">
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=85" alt="Edifício moderno">
+          <div class="card-content">
+            <span class="card-label">08 / PERSONALIZADO</span>
+            <h3>Outros seguros</h3>
+            <p>Converse com nossa equipe sobre outras possibilidades.</p>
+            <a href="#cotacao" class="card-link">Saiba mais ↗</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section class="differentials section">
+    <div class="container">
+      <span class="eyebrow">POR QUE A GERMAX</span>
+      <h2>Mais proximidade. <em>Mais clareza.</em></h2>
+
+      <div class="differential-grid">
+        <article>
+          <span class="card-number">01 / ATENDIMENTO</span>
+          <div class="differential-icon">✧</div>
+          <h3>Atendimento humano</h3>
+          <p>A atenção às necessidades de cada cliente é parte fundamental da nossa atuação.</p>
+        </article>
+
+        <article>
+          <span class="card-number">02 / ORIENTAÇÃO</span>
+          <div class="differential-icon">◇</div>
+          <h3>Clareza nas escolhas</h3>
+          <p>Explicamos as possibilidades de forma simples para apoiar sua decisão.</p>
+        </article>
+
+        <article>
+          <span class="card-number">03 / EXPERIÊNCIA</span>
+          <div class="differential-icon">✦</div>
+          <h3>Experiência e confiança</h3>
+          <p>Mais de 20 anos de atuação acompanhando diferentes necessidades.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="about section" id="sobre">
+    <div class="container about-grid">
+      <div class="about-mark">
+        <span>G</span>
+        <small>GERMAX</small>
+        <i>Proteção e confiança</i>
+      </div>
+
+      <div class="about-content">
+        <span class="eyebrow">SOBRE A GERMAX</span>
+        <h2>Uma trajetória de confiança e orientação.</h2>
+        <p>A GERMAX Administradora de Seguros atua há mais de 20 anos, oferecendo atendimento próximo e orientação para diferentes necessidades de proteção.</p>
+        <p>Nosso compromisso é tornar o universo dos seguros mais compreensível, transparente e conectado à realidade de cada cliente.</p>
+        <a href="#cotacao" class="button button-gold">Fale com a GERMAX ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- AVALIAÇÕES -->
+  <section class="reviews section" id="avaliacoes">
+    <div class="container">
+      <span class="eyebrow">GERMAX / EXPERIÊNCIA</span>
+      <h2>O cuidado que faz a <em>diferença.</em></h2>
+      <p class="reviews-intro">Sua opinião é importante para nós. Conte como foi sua experiência com a GERMAX.</p>
+
+      <div class="reviews-grid">
+        <article class="review-card">
+          <span class="review-symbol">✧</span>
+          <h3>Atendimento próximo</h3>
+          <p>Valorizamos cada cliente e buscamos oferecer atenção em todos os momentos.</p>
+        </article>
+
+        <article class="review-card">
+          <span class="review-symbol">◇</span>
+          <h3>Segurança e confiança</h3>
+          <p>Nosso compromisso é ajudar você a proteger o que realmente importa.</p>
+        </article>
+
+        <article class="review-card">
+          <span class="review-symbol">✦</span>
+          <h3>Seu feedback importa</h3>
+          <p>Sua opinião nos ajuda a melhorar continuamente nossos serviços.</p>
+        </article>
+      </div>
+
+      <button type="button" class="review-open-button" id="openReview">
+        ★ FAÇA SUA AVALIAÇÃO <span>↗</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- MODAL DE AVALIAÇÃO -->
+  <div class="review-modal" id="reviewModal" aria-hidden="true">
+    <div class="review-modal-content" role="dialog" aria-modal="true" aria-labelledby="reviewTitle">
+      <button type="button" class="review-close" id="closeReview" aria-label="Fechar">×</button>
+
+      <span class="eyebrow">GERMAX / SUA OPINIÃO</span>
+      <h2 id="reviewTitle">Avalie sua experiência</h2>
+      <p>Conte para nós como foi seu atendimento.</p>
+
+      <form id="reviewForm">
+        <label for="reviewName">Seu nome</label>
+        <input type="text" id="reviewName" placeholder="Digite seu nome" required>
+
+        <label>Sua nota</label>
+        <div class="rating-stars" role="group" aria-label="Selecione sua nota">
+          <button type="button" data-rating="1" aria-label="1 estrela">★</button>
+          <button type="button" data-rating="2" aria-label="2 estrelas">★</button>
+          <button type="button" data-rating="3" aria-label="3 estrelas">★</button>
+          <button type="button" data-rating="4" aria-label="4 estrelas">★</button>
+          <button type="button" data-rating="5" aria-label="5 estrelas">★</button>
+        </div>
+
+        <input type="hidden" id="reviewRating">
+
+        <label for="reviewComment">Seu comentário</label>
+        <textarea id="reviewComment" rows="4" placeholder="Conte como foi sua experiência..." required></textarea>
+
+        <button type="submit" class="button button-gold review-submit">
+          ENVIAR AVALIAÇÃO PELO WHATSAPP ↗
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- COTAÇÃO -->
+  <section class="quote section" id="cotacao">
+    <div class="container quote-container">
+      <div class="quote-heading">
+        <span class="eyebrow">SOLICITE SUA COTAÇÃO</span>
+        <h2>Vamos conversar sobre proteção?</h2>
+        <p>Preencha seus dados e envie sua solicitação diretamente para nossa equipe.</p>
+        <div class="quote-note">Atendimento próximo, orientação clara e soluções para suas necessidades.</div>
+      </div>
+
+      <form id="quoteForm" class="quote-form">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="name">Nome completo *</label>
+            <input type="text" id="name" placeholder="Seu nome" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Telefone / WhatsApp *</label>
+            <input type="tel" id="phone" placeholder="Seu telefone" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" placeholder="Seu e-mail">
+          </div>
+
+          <div class="form-group">
+            <label for="product">Seguro desejado *</label>
+            <select id="product" required>
+              <option value="">Selecione</option>
+              <option>Automóvel</option>
+              <option>Motocicleta</option>
+              <option>Vida</option>
+              <option>Residencial</option>
+              <option>Empresarial</option>
+              <option>Saúde</option>
+              <option>Rural / Agronegócio</option>
+              <option>Outros</option>
+            </select>
+          </div>
+
+          <div class="form-group full-width">
+            <label for="city">Cidade / UF</label>
+            <input type="text" id="city" placeholder="Cidade e estado">
+          </div>
+
+          <div class="form-group full-width">
+            <label for="message">Mensagem</label>
+            <textarea id="message" rows="4" placeholder="Conte um pouco sobre sua necessidade"></textarea>
+          </div>
+        </div>
+
+        <label class="consent">
+          <input type="checkbox" id="consent" required>
+          <span>Autorizo o contato para atendimento da minha solicitação.</span>
+        </label>
+
+        <button type="submit" class="button button-gold">Enviar solicitação pelo WhatsApp ↗</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="contact section" id="contato">
+    <div class="container contact-grid">
+      <div>
+        <span class="eyebrow">FALE CONOSCO</span>
+        <h2>Estamos à disposição.</h2>
+        <p class="contact-intro">Será um prazer conversar com você e ajudar a encontrar a solução adequada.</p>
+      </div>
+
+      <div class="contact-details">
+        <p><strong>WhatsApp</strong><a href="https://wa.me/5566984261760" target="_blank" rel="noopener">(66) 98426-1760</a></p>
+        <p><strong>E-mail</strong><a href="mailto:germaxcorretora@outlook.com">germaxcorretora@outlook.com</a></p>
+        <p><strong>Endereço</strong><span>Avenida Canaã, Centro, Confresa-MT, prédio do Santander, 1º piso.</span></p>
+        <p><strong>Responsável técnico</strong><span>Gercimar Alves da Cruz</span></p>
+        <p><strong>Instagram</strong><a href="https://www.instagram.com/germaxcorretora/" target="_blank" rel="noopener noreferrer">@germaxcorretora ↗</a></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- RODAPÉ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <a href="#inicio" class="brand2">
+        <img src="logonova2.png">
+      </a>
+
+      <div class="footer-links">
+        <a href="#inicio">Início</a>
+        <a href="#seguros">Seguros</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </div>
+
+    <p class="footer-legal">
+      As condições, coberturas, disponibilidades e aceitação dependem da análise e das condições contratuais de cada produto.
+    </p>
+
+    <p class="copyright">© 2026 GERMAX Administradora de Seguros. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<a class="whatsapp-button" href="https://wa.me/5566984261760?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20GERMAX." target="_blank" rel="noopener" aria-label="Fale com a GERMAX pelo WhatsApp">
+  WhatsApp ↗
+</a>
+
+</body>
+</html>
+|
+
+
+
+
+
+
+
